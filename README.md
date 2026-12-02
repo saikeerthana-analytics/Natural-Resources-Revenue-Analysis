@@ -109,7 +109,7 @@ Oil accounts for approximately half of total revenue, indicating significant com
 ## 8. Project structure
 
 ```text
-saikeerthana.da@gmail.com/
+keerthanasai2101@gmail.com/
 ├── Data_and_Data_Dictionary/
 │   ├── Dataset
 │   ├── Data Dictionary
