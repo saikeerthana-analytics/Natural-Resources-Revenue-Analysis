@@ -140,6 +140,9 @@ The repository is organized into dedicated folders for datasets, SQL scripts, Po
 4. Open `Natural_Resources_Analysis.ipynb` and run the cells in order.
 5. Save the notebook with outputs. The HTML export can be opened in a browser without running Python or connecting to SQL Server.
 
-## 10. Conclusion
+## 10.Dashboard Link
+  https://app.powerbi.com/links/BC7lkCOQtR?ctid=df8679cd-a80e-45d8-99ac-c83ed7ff95a0&pbi_source=linkShare
+
+## 11. Conclusion
 
 This project demonstrates an integrated approach to data analytics, from data preparation and SQL exploration to dashboard reporting, predictive modelling and business recommendations. The results highlight the importance of commodity concentration, revenue volatility and reliable data quality in supporting informed revenue planning. The predictive models provide a baseline for further analysis rather than a guarantee of future revenue performance.
